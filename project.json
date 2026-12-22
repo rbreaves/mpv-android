@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "project_id": "github.com/rbreaves/mpv-android",
+  "name": "mpv-android",
+  "stages": [
+    "backlog",
+    "next",
+    "in_progress",
+    "testing",
+    "done"
+  ],
+  "qa": "optional"
+}
